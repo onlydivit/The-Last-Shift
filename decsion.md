@@ -6,6 +6,8 @@ Impact ratings describe the scope of a decision. **High** affects the core game,
 
 ## Game design
 
+The user selected Signal Slip as the current launcher icon. The anonymous portrait on a hotel ID reflects the hidden-role premise. A single default icon asset lets a future artwork change apply across targets that inherit the Unity default.
+
 | Decision | Status | Why it was taken | Impact |
 | --- | --- | --- | --- |
 | A serious hotel horror game with hidden staff conspirators | Implemented | The hotel gives workers a reason to move around, complete jobs, and investigate disappearances. The human conspirator and secret ritual give the prototype its own premise within social deduction. | **High.** Establishes the setting, roles, evidence, and tense, non-graphic presentation. |

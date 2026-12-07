@@ -4,6 +4,8 @@ This is the current guide to entering and playing a match, with planned changes 
 
 ## Current entry flow
 
+Unity uses the Signal Slip badge as the default app icon. Its teal holder and glitched violet portrait identify the game on the launcher.
+
 Launch shows the brass key-tag logo for two seconds, followed by a skippable 30-second hotel story featuring Rowan, Ellis, Mara and Jules. Home then offers Play, Customize, Settings and Tutorial. In Customize, browse the four opening characters or four additional cast members, preview their everyday outfits and press **Select character** to save the choice on this device. Settings saves joystick size, joystick side and master volume. The action buttons move to the opposite side of the joystick. Replay intro starts the opening again.
 
 Play offers **Play online** (locked), **Create a room** and **Find room**. Create a room returns a private six-character invitation containing both letters and numbers. Find room accepts the host’s code. Tutorial covers movement, investigation, delivery and rescue and opens offline practice.

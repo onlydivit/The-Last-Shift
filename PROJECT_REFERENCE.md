@@ -184,6 +184,8 @@ The game includes a large circular movement pad and on-screen action buttons. An
 
 ### Editable hotel and art assets
 
+- `Assets/LastShift/AppIcon.png` — approved Signal Slip launcher artwork, referenced by the default icon in Unity Player Settings. Replace this PNG while retaining its `.meta` file to revise the artwork later.
+
 - `Assets/LastShift/Resources/FourLevelHotel.json` — editable room shell and prop layout.
 - `Assets/LastShift/Resources/HotelColor.shader` — hotel lighting and sight-mask shader.
 - `Assets/LastShift/Resources/Cast/` — eight cast FBX models and shared atlas.
